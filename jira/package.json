@@ -35,7 +35,7 @@
         "@types/node": "^20.19.43",
         "@types/ws": "^8.18.2",
         "esbuild": "^0.28.2",
-        "tsx": "^4.20.6",
+        "tsx": "^4.23.16",
         "typescript": "^5.9.3"
     },
     "overrides": {
